@@ -1,0 +1,22 @@
+{
+ "company": "Joltz",
+ "accent": "#2fa39c",
+ "ink": "#ffffff",
+ "font_head": "Inter",
+ "font_body": "Inter",
+ "font_css_url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap",
+ "num_style": "color:#1d7a75",
+ "em_style": "color:#1d7a75",
+ "headline": "Höhle der Löwen viewers land on your shop. Now the first screen <em>sells the gum.</em>",
+ "sub": "Today the first screen is a photo and \"Entdecke den Joltz Koffeinkaugummi\": no price, no buy button, no mention of the show. The rebuild puts all three where a TV viewer looks first.",
+ "cta": "Open the rebuilt homepage →",
+ "changes": [
+  ["\"1 Kaugummi = 1 Espresso\" as the headline", "Your best line was hidden mid-page. Now it's the first thing anyone reads."],
+  ["Price + buy button above the fold", "CHF 3.65, about 37 Rappen per boost, with one black \"Jetzt kaufen\" button."],
+  ["The Löwen moment, up top", "A \"Gesehen in der Höhle der Löwen\" badge and a section on the pitch, for everyone who googles you after the episode."],
+  ["Energy drink vs Joltz vs coffee", "A three-card comparison built from the claims already on your site."],
+  ["Where to buy, in one row", "Coop to go, Brack.ch and your shop side by side."]
+ ],
+ "also_fixed": ["English toggle kept", "Team story moved next to your team photo", "Mobile layout stacks the hero", "Ready to drop into a Shopify Dawn section"],
+ "footnote": "Images and prices from joltz.ch; show facts from Startupticker (4 Dec 2026)."
+}
